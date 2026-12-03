@@ -1,0 +1,41 @@
+name: Update Pixel Telemetry HUD
+
+on:
+  schedule:
+    # Refreshes live GitHub stats daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Live Pixel Telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py --update-telemetry --username "${{ github.repository_owner }}"
+
+      - name: Commit updated telemetry card if changed
+        run: |
+          if ! git diff --quiet assets/telemetry-card.svg; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/telemetry-card.svg
+            git commit -m "chore: refresh live pixel telemetry HUD"
+            git push
+          else
+            echo "No telemetry changes to commit."
+          fi

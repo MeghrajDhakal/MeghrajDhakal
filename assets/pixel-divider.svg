@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 16" width="900" height="16" role="img" aria-label="Pixel divider">
+
+    <style>
+      .gem-pulse { animation: pulse 2.4s steps(2, end) infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+      @media (prefers-reduced-motion: reduce) { .gem-pulse { animation: none; } }
+    </style>
+    
+<g shape-rendering="crispEdges">
+<path fill="#1e293b" d="M8 6h6v4h-6zM20 6h6v4h-6zM32 6h6v4h-6zM44 6h6v4h-6zM56 6h6v4h-6zM68 6h6v4h-6zM80 6h6v4h-6zM92 6h6v4h-6zM104 6h6v4h-6zM116 6h6v4h-6zM128 6h6v4h-6zM140 6h6v4h-6zM152 6h6v4h-6zM164 6h6v4h-6zM176 6h6v4h-6zM188 6h6v4h-6zM200 6h6v4h-6zM212 6h6v4h-6zM224 6h6v4h-6zM236 6h6v4h-6zM248 6h6v4h-6zM260 6h6v4h-6zM272 6h6v4h-6zM284 6h6v4h-6zM296 6h6v4h-6zM308 6h6v4h-6zM320 6h6v4h-6zM332 6h6v4h-6zM344 6h6v4h-6zM356 6h6v4h-6zM368 6h6v4h-6zM380 6h6v4h-6zM392 6h6v4h-6zM404 6h6v4h-6zM490 6h6v4h-6zM502 6h6v4h-6zM514 6h6v4h-6zM526 6h6v4h-6zM538 6h6v4h-6zM550 6h6v4h-6zM562 6h6v4h-6zM574 6h6v4h-6zM586 6h6v4h-6zM598 6h6v4h-6zM610 6h6v4h-6zM622 6h6v4h-6zM634 6h6v4h-6zM646 6h6v4h-6zM658 6h6v4h-6zM670 6h6v4h-6zM682 6h6v4h-6zM694 6h6v4h-6zM706 6h6v4h-6zM718 6h6v4h-6zM730 6h6v4h-6zM742 6h6v4h-6zM754 6h6v4h-6zM766 6h6v4h-6zM778 6h6v4h-6zM790 6h6v4h-6zM802 6h6v4h-6zM814 6h6v4h-6zM826 6h6v4h-6zM838 6h6v4h-6zM850 6h6v4h-6zM862 6h6v4h-6zM874 6h6v4h-6zM886 6h6v4h-6z"/>
+<path fill="#065f46" d="M424 6h8v4h-8zM468 6h8v4h-8z"/>
+<g class="gem-pulse">
+<rect x="448" y="0" width="4" height="16" fill="#34d399"/>
+<rect x="444" y="4" width="12" height="8" fill="#10b981"/>
+<rect x="440" y="6" width="20" height="4" fill="#34d399"/>
+<rect x="448" y="6" width="4" height="4" fill="#f8fafc"/>
+</g>
+</g>
+</svg>
